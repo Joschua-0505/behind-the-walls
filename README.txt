@@ -1,0 +1,2 @@
+Behind the Walls 1.0
+index.html im Browser öffnen. Für Hosting alle Dateien in ein GitHub-Pages-Repository hochladen (GitHub Pages aus Branch main / root aktivieren). Keine API-Schlüssel nötig. Offline-Modus erst nach erstem HTTPS-Aufruf. Spielstand bleibt pro Browser und Origin lokal; vorher exportieren und auf neuer Adresse importieren. Sound optional. Historische Dokumentation enthält drei Gerichtsentscheidungen; zehn interaktive Fälle sind fiktiv. Keine echte psychologische oder juristische Beratung.
